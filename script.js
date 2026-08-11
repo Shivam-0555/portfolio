@@ -61,3 +61,42 @@ setTimeout(type,300);
 }
 }
 type();
+
+// Certificate preview modal / open in new tab
+(function(){
+	const modal = document.getElementById('cert-modal');
+	const modalImg = document.getElementById('modal-img');
+	const modalOpenNew = document.getElementById('modal-opennew');
+	if(!modal) return;
+
+	function openModal(src){
+		modalImg.src = src;
+		modalOpenNew.href = src;
+		modal.classList.add('open');
+		modal.setAttribute('aria-hidden','false');
+	}
+
+	function closeModal(){
+		modal.classList.remove('open');
+		modal.setAttribute('aria-hidden','true');
+		modalImg.src = '';
+	}
+
+	document.querySelectorAll('.view-btn, .certificate-img').forEach(el=>{
+		el.addEventListener('click', function(e){
+			const src = this.dataset.full || this.getAttribute('data-full') || this.src;
+			if(!src) return;
+			openModal(src);
+		});
+	});
+
+	// close on overlay or close button
+	modal.querySelectorAll('.modal-overlay, .modal-close').forEach(btn=>{
+		btn.addEventListener('click', closeModal);
+	});
+
+	// close on escape
+	window.addEventListener('keydown', (e)=>{
+		if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+	});
+})();

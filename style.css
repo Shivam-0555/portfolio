@@ -10,7 +10,7 @@
 }
 
 body{
-    background:#071A1D;
+    background: #071A1D;
     color:#fff;
     overflow-x:hidden;
 }
@@ -322,3 +322,111 @@ to{
 transform:translateY(0);
 }
 }
+.certificate-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.certificate-img:hover {
+    transform: scale(1.03);
+}
+
+.certificate-card h3 {
+    color: #c60cdb;
+    margin-bottom: 10px;
+}
+
+.certificate-card p {
+    color: #ddd;
+    margin-bottom: 8px;
+}
+
+/* Certificates section styles */
+#certificates h2{
+    color:#fff;
+    margin-bottom:20px;
+}
+.cert-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+.cert-card{
+    padding:20px;
+}
+.cert-actions{
+    display:flex;
+    gap:12px;
+    margin-top:12px;
+}
+
+/* Modal styles */
+.modal{
+    position:fixed;
+    inset:0;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:2000;
+    padding:24px;
+}
+.modal.open{display:flex}
+.modal-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.7);
+}
+.modal-content{
+    position:relative;
+    max-width:1000px;
+    width:100%;
+    background:rgba(10,10,10,0.85);
+    border-radius:14px;
+    padding:18px;
+    z-index:2010;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    align-items:center;
+}
+.modal-content img{
+    width:100%;
+    height:auto;
+    max-height:80vh;
+    object-fit:contain;
+    border-radius:8px;
+}
+
+@media (max-width:600px){
+    .hero-text h1{font-size:32px}
+    .hero-text p{width:100%}
+    .certificate-img{height:150px}
+}
+
+/* Contact links with logos */
+.contact-links{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:12px;
+}
+.contact-link{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    color:#fff;
+    background:rgba(255,255,255,0.03);
+    padding:8px 12px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,0.06);
+    transition:transform .18s ease, box-shadow .18s ease;
+}
+.contact-link svg{width:22px;height:22px;fill:#c60cdb}
+.contact-link span{font-weight:600}
+.contact-link:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(198,12,219,0.18)}
