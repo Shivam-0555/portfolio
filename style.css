@@ -551,8 +551,11 @@ section > h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(28px,4vw,46p
 .project-subtitle{color:var(--lime);}
 .project-card p:not(.project-subtitle){color:var(--muted);}
 .tech-list span{border-color:rgba(200,243,107,.25);color:#d9eca8;background:rgba(200,243,107,.05);}
-.contact-links{display:flex;flex-wrap:wrap;gap:12px;}
-.contact-link{border-color:var(--line);background:var(--panel);color:var(--cream);}
+#contact{max-width:980px;}
+#contact > p{margin:0 0 8px;color:var(--muted);}
+#contact > p:first-of-type{margin-top:6px;}
+#contact > p a{color:var(--lime);text-underline-offset:4px;}
+#contact > p a:hover{color:var(--cream);}
 footer{margin-top:90px;padding:28px;background:#0b0f0c;border-top:1px solid var(--line);color:var(--muted);}
 
 @media (max-width:760px){
@@ -639,20 +642,27 @@ footer{margin-top:90px;padding:28px;background:#0b0f0c;border-top:1px solid var(
     display:flex;
     gap:12px;
     flex-wrap:wrap;
-    margin-top:12px;
+    margin-top:20px;
 }
 .contact-link{
     display:inline-flex;
     align-items:center;
     gap:10px;
     text-decoration:none;
-    color:#fff;
-    background:rgba(255,255,255,0.03);
-    padding:8px 12px;
+    color:var(--cream);
+    background:var(--panel);
+    padding:10px 15px;
     border-radius:10px;
-    border:1px solid rgba(255,255,255,0.06);
-    transition:transform .18s ease, box-shadow .18s ease;
+    border:1px solid var(--line);
+    transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
 }
-.contact-link svg{width:22px;height:22px;fill:#c60cdb}
+.contact-link svg{width:22px;height:22px;fill:var(--lime)}
 .contact-link span{font-weight:600}
-.contact-link:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(198,12,219,0.18)}
+.contact-link:hover,.contact-link:focus-visible{transform:translateY(-3px);border-color:rgba(200,243,107,.55);box-shadow:0 8px 24px rgba(200,243,107,.12)}
+.contact-link:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+
+@media (max-width:760px){
+    #contact{width:calc(100% - 32px);}
+    .contact-links{align-items:stretch;}
+    .contact-link{justify-content:flex-start;}
+}
