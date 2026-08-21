@@ -12,13 +12,14 @@
 <header>
 <nav>
 <h2 class="logo">ℙ𝕠𝕣𝕥𝕗𝕠𝕝𝕚𝕠🎉</h2>
-<ul>
+<button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+<ul class="site-nav">
 <li><a href="#home">ℍ𝕠𝕞𝕖</a></li>
-<li><a href="#about">𝔸𝕓𝕠𝕦𝕥</a></li>
-<li><a href="#skills">𝕊𝕜𝕚𝕝𝕝𝕤</a></li>
-<li><a href="#projects">ℙ𝕣𝕠𝕛𝕖𝕔𝕥𝕤</a></li>
 <li><a href="/certificate.html">ℂ𝕖𝕣𝕥𝕚𝕗𝕚𝕔𝕒𝕥𝕖</a></li>
-<li><a href="#education">𝔼𝕕𝕦𝕔𝕒𝕥𝕚𝕠𝕟</a></li>
+<li><a href="#achievements">𝔸𝕔𝕙𝕚𝕖𝕧𝕖𝕞𝕖𝕟𝕥𝕤</a></li>
+<li><a href="#about">𝔸𝕓𝕠𝕦𝕥</a></li>
+<li><a href="#skills">𝕋𝕖𝕔𝕙𝕟𝕚𝕔𝕒𝕝 𝕊𝕜𝕚𝕝𝕝𝕤</a></li>
+<li><a href="#projects">ℙ𝕣𝕠𝕛𝕖𝕔𝕥𝕤</a></li>
 <li><a href="#contact">ℂ𝕠𝕟𝕥𝕒𝕔𝕥</a></li>
 </ul>
 </nav>
@@ -26,6 +27,7 @@
 
 <section id="home" class="hero">
 <div class="hero-text">
+<p class="hero-eyebrow">AVAILABLE FOR NEW OPPORTUNITIES</p>
 <h1>Hi🖐️, I'm <span>Shivam Kumar Singh</span></h1>
 <h2>Full Stack Developer</h2>
 <p>
@@ -33,7 +35,12 @@ I build modern web applications using Java, JavaScript,
 
 React, Node.js, MongoDB and solve DSA problems in Java.
 </p>
-<a href="" target="_blank" class="btn">View Resume</a>
+<a href="resume/resume%20(2).pdf" target="_blank" rel="noopener" class="btn resume-btn">View Resume</a>
+<div class="hero-stats" aria-label="Portfolio highlights">
+    <div><strong>3rd</strong><span>Year B.Tech</span></div>
+    <div><strong>8+</strong><span>Projects</span></div>
+    <div><strong>4</strong><span>Certificates</span></div>
+</div>
 </div>
 
 <div class="hero-image">
@@ -48,37 +55,72 @@ React, Node.js, MongoDB and solve DSA problems in Java.
         <img src="certificates/certificate.jpeg"
                  alt="NPTEL Computer Networks Certificate"
                  class="certificate-img"
-                 data-full="assets/certificates/certificate.jpeg">
+                 data-full="certificates/certificate.jpeg">
         <h3>Computer Networks and Internet Protocol</h3>
         <p>NPTEL — IIT Kharagpur • Jan-Apr 2026</p>
         <div class="cert-actions">
-            <button class="btn view-btn" data-full="assets/certificates/certificate.jpeg">Preview</button>
             <a class="btn" href="certificates/certificate.jpeg" target="_blank" rel="noopener">Open full</a>
         </div>
     </div>
 
     <div class="card cert-card">
         <img src="certificates/os-certificate.jpeg"
-                 alt="Certificate 2"
+                 alt="Operating Systems Basics Certificate"
                  class="certificate-img"
-                 data-full="assets/certificates/certificate1.jpeg">
-        <h3>Additional Certificate</h3>
-        <p>Issuer • Date</p>
+                 data-full="certificates/os-certificate.jpeg">
+        <h3>Operating Systems Basics</h3>
+        <p>Cisco Networking Academy • Feb 2025</p>
         <div class="cert-actions">
-            <button class="btn view-btn" data-full="assets/certificates/certificate1.jpeg">Preview</button>
             <a class="btn" href="certificates/os-certificate.jpeg" target="_blank" rel="noopener">Open full</a>
+        </div>
+    </div>
+
+    <div class="card cert-card">
+        <img src="certificates/dsa.jpg"
+                 alt="Data Structures and Algorithms Certificate"
+                 class="certificate-img"
+                 data-full="certificates/dsa.jpg">
+        <h3>Problem Solving (Basic)</h3>
+        <p>Certification • june 2026</p>
+        <div class="cert-actions">
+            <a class="btn" href="certificates/dsa.jpg" target="_blank" rel="noopener">Open full</a>
+        </div>
+    </div>
+
+    <div class="card cert-card">
+        <img src="certificates/javascript_basic.jpg"
+                 alt="JavaScript Basic Certificate"
+                 class="certificate-img"
+                 data-full="certificates/javascript_basic.jpg">
+        <h3>JavaScript (Basic)</h3>
+        <p>Certification • may 2025</p>
+        <div class="cert-actions">
+            <a class="btn" href="certificates/javascript_basic.jpg" target="_blank" rel="noopener">Open full</a>
         </div>
     </div>
 
 </div>
 </section>
+<section id="achievements">
+<h2>𝔸𝕔𝕙𝕚𝕖𝕧𝕖𝕞𝕖𝕟𝕥𝕤</h2>
+<div class="cards">
+    <div class="card achievement-card">
+        <div class="achievement-icon" aria-hidden="true">🏆</div>
+        <h3>Software Development Internship</h3>
+        <p>Stoxra • Internship Offer Letter • 2026</p>
+        <a class="btn" href="intenship/Stoxra-Offer-Letter-STX-INT-2026-488582.pdf" target="_blank" rel="noopener">View Offer Letter</a>
+    </div>
+</div>
+</section>
 <section id="about">
 <h2>𝔸𝕓𝕠𝕦𝕥 𝕞𝕖</h2>
 <p>
+I'm Shivam Kumar Singh, a 3rd-year **B.Tech Computer Science student** and aspiring **Software Engineer** with a strong interest in Full Stack Development and problem-solving.
 
-Computer Science student passionate about Full Stack Development,
+I enjoy building real-world web applications and working with technologies like **Java, JavaScript, Python, HTML, CSS, React, and Next.js**. I’m also actively improving my **Data Structures & Algorithms** and software development skills through projects and practical experience.
 
-Java Programming and Data Structures & Algorithms.
+I’m passionate about learning new technologies, building useful products, and growing as a developer.
+
 </p>
 </section>
 <section id="skills">
@@ -120,25 +162,39 @@ VS Code
 </section>
 <section id="projects">
 <h2>ℙ𝕣𝕠𝕛𝕖𝕔𝕥𝕤</h2>
-<div class="project">
-<h3>StayWay Finder</h3>
-<p>
-A full-stack web application that helps students and newcomers find safe hostels, affordable food, hospitals, ATMs, bus stops, and other essential services using real-time GPS location and interactive maps.
-</p>
+<div class="project-group">
+<h3 class="project-group-title">🚀 Major Projects</h3>
+<div class="project-grid">
+    <article class="project project-card">
+        <h3>Buy • Sell • Swap</h3>
+        <p class="project-subtitle">Campus Marketplace</p>
+        <p>A student marketplace to buy, sell, and swap products easily in one platform.</p>
+        <div class="tech-list">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>node.js</span><span>react</span><span>HTML</span><span>Database(mongo db)</span>
+        </div>
+    </article>
+
+    <article class="project project-card">
+        <h3>StayWay Finder</h3>
+        <p class="project-subtitle">Student Location &amp; Safety Platform</p>
+        <p>Helps students find PGs, hostels, food, ATMs, hospitals, and safer routes in a new city.</p>
+        <div class="tech-list">
+             <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind</span><span>MongoDB</span>
+        </div>
+    </article>
 </div>
-<div class="project">
-<h3>Portfolio Website</h3>
-<p>
-A responsive portfolio website showcasing my projects and skills as a web developer.
-</p>
 </div>
-</section>
-<section id="education">
-<h2>𝔼𝕕𝕦𝕔𝕒𝕥𝕚𝕠𝕟</h2>
-<div class="edu">
-<h3>B.Tech Computer Science</h3>
-<p>Parul Institute of Technology</p>
-<p>2024 - 2028</p>
+
+<div class="project-group">
+<h3 class="project-group-title">💻 Minor Projects</h3>
+<div class="project-grid minor-project-grid">
+    <article class="project project-card"><h3>Mario Game</h3><p>Browser-based Mario-style game.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+    <article class="project project-card"><h3>Spotify Clone</h3><p>Responsive music streaming UI.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+    <article class="project project-card"><h3>YouTube Clone</h3><p>Responsive video-platform UI.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+    <article class="project project-card"><h3>To-Do List</h3><p>Add, manage and remove daily tasks.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+    <article class="project project-card"><h3>Calculator</h3><p>Basic arithmetic calculator.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+    <article class="project project-card"><h3>Counter</h3><p>Increment and decrement counter.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+</div>
 </div>
 </section>
 <section id="contact">

@@ -1,9 +1,23 @@
 //Active Navbar
 const navLinks = document.querySelectorAll("nav a");
+const menuToggle = document.querySelector(".menu-toggle");
+const siteNav = document.querySelector(".site-nav");
+
+menuToggle?.addEventListener("click", () => {
+siteNav.classList.toggle("is-open");
+const isOpen = siteNav.classList.contains("is-open");
+menuToggle.setAttribute("aria-expanded", isOpen);
+menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+menuToggle.textContent = isOpen ? "×" : "☰";
+});
+
 navLinks.forEach(link=>{
 link.addEventListener("click",function(){
 navLinks.forEach(item=>item.classList.remove("active"));
 this.classList.add("active");
+siteNav.classList.remove("is-open");
+menuToggle?.setAttribute("aria-expanded", "false");
+if(menuToggle) menuToggle.textContent = "☰";
 
 });
 
